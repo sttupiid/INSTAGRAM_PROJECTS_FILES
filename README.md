@@ -14,9 +14,8 @@ The code for each video is in its own folder:
 
 ```
 .
-├── 01-project-name/
-│   └── source files
-├── 02-project-name/
+├── 01-project-file
+├── 02-project-file
 └── ...
 ```
 
